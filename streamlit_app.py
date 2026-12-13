@@ -9,6 +9,8 @@ import streamlit as st
 from concurrent.futures import ThreadPoolExecutor
 import queue
 
+st.set_page_config(page_title="Wine Quality SVM Kernel" )
+
 st.write('''## Data(set)''')
 st.write('''This project uses [Red wine quality dataset](https://www.kaggle.com/datasets/yasserh/wine-quality-dataset) in kaggle. This dataset has some information about wines and their quality. We have:''')
 
